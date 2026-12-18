@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <title>CodingSeekho</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-eduwell-style.css">
+    <link rel="stylesheet" href="assets/css/owl.css">
+    <link rel="stylesheet" href="assets/css/lightbox.css">
+
+    <style type="text/css">
+    .main-banner .logo-orbit {
+    position: relative;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  /* width/height are scoped so your theme's image rules don't stretch the logo */
+  .main-banner .logo-orbit .orbit-logo {
+    width: 68%;
+    max-width: 390px;
+    height: auto;
+    position: relative;
+    z-index: 1;
+  }
+  .main-banner .orbit-chip {
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(40, 20, 90, .14);
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e1e2d;
+    white-space: nowrap;
+    animation: chip-float 4s ease-in-out infinite;
+  }
+  .main-banner .orbit-chip img { width: 30px; height: 30px; }
+
+  .main-banner .chip-react  { top: 3%;  left: 14%; }
+  .main-banner .chip-spring { top: 3%;  right: 10%; animation-delay: -.5s; }
+  .main-banner .chip-python { top: 24%; left: 0;    animation-delay: -1s; }
+  .main-banner .chip-js     { top: 24%; right: 0;   animation-delay: -1.5s; }
+  .main-banner .chip-ai     { top: 68%; left: 0;    animation-delay: -2s; }
+  .main-banner .chip-java   { top: 68%; right: 0;   animation-delay: -2.5s; }
+  .main-banner .chip-sql    { bottom: 3%; left: 14%;  animation-delay: -3s; }
+  .main-banner .chip-node   { bottom: 3%; right: 10%; animation-delay: -3.5s; }
+
+  @keyframes chip-float {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-10px); }
+  }
+
+  @media (max-width: 575px) {
+    .main-banner .logo-orbit { min-height: 380px; }
+    .main-banner .orbit-chip { padding: 8px; }
+    .main-banner .orbit-chip span { display: none; }
+    .main-banner .orbit-chip img { width: 26px; height: 26px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .main-banner .orbit-chip { animation: none; }
+  }
+    
+      a{
+    text-decoration:none;
+  }
+  .floating_btn {
+    position: fixed;
+    bottom: 90px;
+    right: 15px;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content:center;
+    z-index: 1000;
+  }
+  
+  @keyframes pulsing {
+    to {
+      box-shadow: 0 0 0 30px rgba(232, 76, 61, 0);
+    }
+  }
+  
+  .contact_icon {
+    background-color: #42db87;
+    color: #fff;
+    width: 60px;
+    height: 60px;
+    font-size:30px;
+    border-radius: 50px;
+    text-align: center;
+    box-shadow: 2px 2px 3px #999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translatey(0px);
+    animation: pulse 1.5s infinite;
+    box-shadow: 0 0 0 0 #42db87;
+    -webkit-animation: pulsing 1.25s infinite cubic-bezier(0.66, 0, 0, 1);
+    -moz-animation: pulsing 1.25s infinite cubic-bezier(0.66, 0, 0, 1);
+    -ms-animation: pulsing 1.25s infinite cubic-bezier(0.66, 0, 0, 1);
+    animation: pulsing 1.25s infinite cubic-bezier(0.66, 0, 0, 1);
+    font-weight: normal;
+    font-family: sans-serif;
+    text-decoration: none !important;
+    transition: all 300ms ease-in-out;
+  }
+  
+  
+  .text_icon {
+    margin-top: 12px;
+    color: #707070;
+    font-size: 13px;
+  }
+  </style>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+  </head>
+
+<body>
+  <div class="floating_btn">
+    <a target="_blank" href="https://wa.me/917385967573">
+      <div class="contact_icon">
+        <i class="fa fa-whatsapp my-float"></i>
+      </div>
+    </a>
+    <b><p class="text_icon" style="color: rgb(55, 29, 199);">Talk to us?</p></b>
+  </div>
+  <!-- ***** Header Area Start ***** -->
+ <header class="cs-header">
+  <div class="container">
+    <nav class="cs-nav">
+      <a href="index.html" class="cs-logo">
+        <img src="assets/images/cslogo.png" alt="CodingSeekho">
+      </a>
+
+      <button type="button" class="cs-toggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="cs-menu">
+        <ul class="cs-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="our-services.html">Notes</a></li>
+          <li><a href="contact-us.html">Contact Us</a></li>
+        </ul>
+        <div class="cs-actions">
+          <a class="cs-btn cs-outline" href="mailto:info.codingseekho@gmail.com" title="info.codingseekho@gmail.com"><i class="fa fa-envelope"></i> Email Us</a>
+          <a class="cs-btn cs-solid" href="tel:7385967573"><i class="fa fa-phone"></i> 7385967573</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .cs-header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: #fff; box-shadow: 0 2px 16px rgba(40, 20, 90, .08); }
+  .cs-header .cs-nav { display: flex; align-items: center; justify-content: space-between; height: 80px; }
+  .cs-header .cs-logo img { display: block; height: 64px; width: auto; }
+  .cs-header .cs-menu { display: flex; align-items: center; gap: 32px; }
+  .cs-header .cs-links { display: flex; gap: 28px; margin: 0; padding: 0; list-style: none; }
+  .cs-header .cs-links a { position: relative; display: block; padding: 8px 0; font-size: 15px; font-weight: 600; color: #222; text-decoration: none; white-space: nowrap; }
+  .cs-header .cs-links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; border-radius: 3px; background: #6a0dd0; transform: scaleX(0); transition: transform .25s; }
+  .cs-header .cs-links a:hover, .cs-header .cs-links a.is-active { color: #6a0dd0; }
+  .cs-header .cs-links a:hover::after, .cs-header .cs-links a.is-active::after { transform: scaleX(1); }
+  .cs-header .cs-actions { display: flex; gap: 10px; }
+  .cs-header .cs-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 18px; border: 2px solid #6a0dd0; border-radius: 8px; font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .cs-header .cs-outline { color: #6a0dd0; background: #fff; }
+  .cs-header .cs-solid { color: #fff; background: #6a0dd0; }
+  .cs-header .cs-btn:hover { background: #530aa6; border-color: #530aa6; color: #fff; }
+  .cs-header .cs-toggle { display: none; width: 44px; height: 44px; padding: 10px; background: none; border: 0; cursor: pointer; }
+  .cs-header .cs-toggle span { display: block; height: 3px; margin: 4px 0; border-radius: 3px; background: #222; }
+
+  @media (max-width: 1199px) {
+    .cs-header .cs-toggle { display: block; }
+    .cs-header .cs-menu { display: none; position: absolute; top: 80px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 16px; padding: 16px 20px 24px; max-height: calc(100vh - 80px); overflow-y: auto; background: #fff; box-shadow: 0 12px 20px rgba(40, 20, 90, .12); }
+    .cs-header .cs-menu.is-open { display: flex; }
+    .cs-header .cs-links { flex-direction: column; gap: 4px; }
+    .cs-header .cs-actions { flex-direction: column; }
+  }
+
+  /* Rounded gradient theme */
+  .cs-header { left: 10px; right: 10px; border-radius: 0 0 60px 60px; background: linear-gradient(90deg, #eee0e6 0%, #a79bda 35%, #7470d4 65%, #3633cc 100%); }
+  .cs-header .cs-nav { height: 96px; }
+  .cs-header .cs-logo img { height: 68px; }
+  .cs-header .cs-links a, .cs-header .cs-links a:hover, .cs-header .cs-links a.is-active { color: #fff; letter-spacing: .5px; }
+  .cs-header .cs-links a::after { background: #fff; }
+  .cs-header .cs-btn, .cs-header .cs-btn:hover { color: #fff; border: 0; padding: 14px 20px; background: linear-gradient(45deg, #a98be8, #6a2fc8); }
+  .cs-header .cs-btn:hover { background: #530aa6; }
+  .cs-header .cs-toggle span { background: #fff; }
+  @media (max-width: 1199px) {
+    .cs-header { left: 6px; right: 6px; border-radius: 0 0 32px 32px; }
+    .cs-header .cs-nav { height: 80px; }
+    .cs-header .cs-logo img { height: 58px; }
+    .cs-header .cs-menu.is-open { top: 86px; border-radius: 24px; background: linear-gradient(135deg, #6f66cc, #3633cc); }
+  }
+</style>
+
+<script>
+  (function () {
+    var header = document.querySelector('.cs-header');
+    var toggle = header.querySelector('.cs-toggle');
+    var menu = header.querySelector('.cs-menu');
+
+    toggle.addEventListener('click', function () {
+      toggle.setAttribute('aria-expanded', menu.classList.toggle('is-open'));
+    });
+
+    // Highlight the current page
+    var page = location.pathname.split('/').pop() || 'index.html';
+    header.querySelectorAll('.cs-links a').forEach(function (link) {
+      if (link.getAttribute('href') === page) link.classList.add('is-active');
+    });
+  })();
+</script>
+  <!-- ***** Header Area End ***** -->
+
+  <!-- ***** Main Banner Area Start ***** -->
+ <section class="main-banner" id="top">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6 align-self-center">
+        <div class="header-text">
+          <h2>The Coding Era Begins</h2>
+          <h3>Learn from Industry Experts – Coding &amp; Non-Coding,<br>
+            <em>"Courses for Every Career Path."</em></h3>
+          <div class="main-button-gradient">
+            <div class="scroll-to-section"><a href="#contact-section">Join Us Now!</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 align-self-center">
+        <div class="right-image logo-orbit">
+          <img class="orbit-logo" src="assets/images/cslogo.png" alt="Coding Seekho by Vikas Singh">
+
+          <div class="orbit-chip chip-react"><img src="assets/images/react.svg" alt=""><span>React</span></div>
+          <div class="orbit-chip chip-spring"><img src="assets/images/spring.svg" alt=""><span>Spring Boot</span></div>
+          <div class="orbit-chip chip-python"><img src="assets/images/python.svg" alt=""><span>Python</span></div>
+          <div class="orbit-chip chip-js"><img src="assets/images/javascript.svg" alt=""><span>JavaScript</span></div>
+          <div class="orbit-chip chip-ai"><img src="assets/images/tensorflow.svg" alt=""><span>AI / ML</span></div>
+          <div class="orbit-chip chip-java"><img src="assets/images/java.svg" alt=""><span>Java</span></div>
+          <div class="orbit-chip chip-sql"><img src="assets/images/mysql.svg" alt=""><span>MySQL</span></div>
+          <div class="orbit-chip chip-node"><img src="assets/images/nodejs.svg" alt=""><span>Node.js</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <style>
+  /* Remove the theme's dotted decoration behind and over the logo */
+  .main-banner .right-image.logo-orbit::before,
+  .main-banner .right-image.logo-orbit::after {
+    display: none !important;
+  }
+
+  .main-banner .logo-orbit .orbit-logo {
+    position: relative;
+    z-index: 5;
+    opacity: 1;
+  }
+
+  .main-banner .logo-orbit .orbit-chip {
+    z-index: 6;
+  }
+</style>
+</section>
+  <!-- ***** Main Banner Area End ***** -->
+
+  <!--<section class="services" id="services">-->
+  <!--  <div class="container">-->
+  <!--    <div class="row">-->
+  <!--      <div class="col-lg-12">-->
+  <!--        <div class="section-heading">-->
+          
+  <!--          <h4>Our <em>Placed</em> Student</h4>-->
+  <!--        </div>-->
+  <!--      </div>-->
+  <!--      <div class="col-lg-12">-->
+  <!--        <div class="owl-service-item owl-carousel">-->
+  <!--          <div >-->
+  <!--            <div class="service-item">-->
+  <!--              <div class="icon">-->
+  <!--                <img id="plc" src="assets/images/p.jpg" alt="">-->
+  <!--              </div>-->
+               
+  <!--            </div>-->
+  <!--          </div>-->
+            <!--<div >-->
+            <!--  <div class="service-item">-->
+            <!--    <div class="icon">-->
+            <!--      <img id="plc" src="assets/images/p.jpg" alt="">-->
+            <!--    </div>-->
+               
+            <!--  </div>-->
+            <!--</div>-->
+            <!--<div >-->
+            <!--  <div class="service-item">-->
+            <!--    <div class="icon">-->
+            <!--      <img id="plc" src="assets/images/p.jpg" alt="">-->
+            <!--    </div>-->
+            <!--    </div>-->
+            <!--</div>-->
+            <!--<div >-->
+            <!--  <div class="service-item">-->
+            <!--    <div class="icon">-->
+            <!--      <img id="plc" src="assets/images/p.jpg" alt="">-->
+            <!--    </div>-->
+              
+               
+            <!--  </div>-->
+            <!--</div>-->
+            <!--<div >-->
+            <!--  <div class="service-item">-->
+            <!--    <div class="icon">-->
+            <!--      <img id="plc" src="assets/images/p.jpg" alt="">-->
+            <!--    </div>-->
+               
+            <!--  </div>-->
+            <!--</div>-->
+            <!--<div >-->
+            <!--  <div class="service-item">-->
+            <!--    <div class="icon">-->
+            <!--      <img id="plc" src="assets/images/p.jpg" alt="">-->
+            <!--    </div>-->
+              
+            <!--  </div>-->
+            <!--</div>-->
+            <!--<div >-->
+            <!--  <div class="service-item" >-->
+            <!--    <div class="icon">-->
+            <!--      <img id="plc" src="assets/images/p.jpg" alt="">-->
+            <!--    </div>-->
+                
+            <!--  </div>-->
+            <!--</div>-->
+           
+  <!--        </div>-->
+  <!--      </div>-->
+  <!--    </div>-->
+  <!--  </div>-->
+  <!--</section>-->
+
+  
+
+  <section class="simple-cta">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-5 offset-lg-1">
+          <div class="left-image">
+            <img src="assets/images/cta-left-image.png" alt="">
+          </div>
+        </div>
+        <div class="col-lg-5 align-self-center">
+          <h6>Get the sale right now!</h6>
+          <h4>Up to 30% OFF For 1+ courses</h4>
+          <p>Kogi VHS freegan bicycle rights try-hard green juice probably haven't heard of them cliche la croix af chillwave.</p>
+          <div class="white-button">
+            <a href="https://web.codingseekho.in/new-courses">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-heading">
+            <h4>Students Achieved Their <em>Dream Job</em> At</h4>
+          </div>
+        </div>
+        <!--<div class="col-lg-12">-->
+        <!--  <div class="owl-testimonials owl-carousel" style="position: relative;">-->
+        <!--    <div >-->
+        <!--        <img src="assets/images/deloite.png" alt="">-->
+        <!--    </div>-->
+        <!--    <div>-->
+        <!--         <img src="assets/images/mc.png" alt="">-->
+        <!--    </div>-->
+        <!--    <div >-->
+        <!--         <img src="assets/images/gogle.png" alt="">-->
+        <!--    </div>-->
+
+        <!--    <div >-->
+        <!--         <img src="assets/images/del.png" alt="">-->
+        <!--    </div>-->
+        <!--    <div style="align-items: center;">-->
+        <!--          <img src="assets/images/amazon.png" alt="">-->
+        <!--    </div>-->
+            
+        <!--    <div style="align-items: center;">-->
+        <!--          <img src="assets/images/ibm.png" alt="">-->
+        <!--    </div>-->
+        <!--    <div style="align-items: center;">-->
+        <!--          <img src="assets/images/sale.png" alt="">-->
+        <!--    </div>-->
+        <!--  </div>-->
+        <!--</div>-->
+      </div>
+    </div>
+  </section>
+
+ 
+  
+
+  <!-- Scripts -->
+  <!-- Bootstrap core JavaScript -->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <script src="assets/js/isotope.min.js"></script>
+    <script src="assets/js/owl-carousel.js"></script>
+    <script src="assets/js/lightbox.js"></script>
+    <script src="assets/js/tabs.js"></script>
+    <script src="assets/js/video.js"></script>
+    <script src="assets/js/slick-slider.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <script>
+        //according to loftblog tut
+        $('.nav li:first').addClass('active');
+
+        var showSection = function showSection(section, isAnimate) {
+          var
+          direction = section.replace(/#/, ''),
+          reqSection = $('.section').filter('[data-section="' + direction + '"]'),
+          reqSectionPos = reqSection.offset().top - 0;
+
+          if (isAnimate) {
+            $('body, html').animate({
+              scrollTop: reqSectionPos },
+            800);
+          } else {
+            $('body, html').scrollTop(reqSectionPos);
+          }
+
+        };
+
+        var checkSection = function checkSection() {
+          $('.section').each(function () {
+            var
+            $this = $(this),
+            topEdge = $this.offset().top - 80,
+            bottomEdge = topEdge + $this.height(),
+            wScroll = $(window).scrollTop();
+            if (topEdge < wScroll && bottomEdge > wScroll) {
+              var
+              currentId = $this.data('section'),
+              reqLink = $('a').filter('[href*=\\#' + currentId + ']');
+              reqLink.closest('li').addClass('active').
+              siblings().removeClass('active');
+            }
+          });
+        };
+
+        $('.main-menu, .responsive-menu, .scroll-to-section').on('click', 'a', function (e) {
+          e.preventDefault();
+          showSection($(this).attr('href'), true);
+        });
+
+        $(window).scroll(function () {
+          checkSection();
+        });
+    </script>
+</body>
+
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'sg2plzcpnl505318'},{'dcenter':'sg2'},{'cp_id':'9829070'},{'cp_cache':''},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
