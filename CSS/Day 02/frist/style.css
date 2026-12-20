@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgba(0, 238, 255, 0.549);
+}
+
+#card{
+    background-color: antiquewhite;
+    height: 200px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid black;
+    box-shadow: 2px 2px;
+
+    margin: 50vh 40vw;
+}
+
+#img{
+    height: 6em;
+    width: 6em;
+    border-radius: 50%;
+    border: 1px solid black ;
+    margin-top: 2px;
+}
+
+#padd{
+    padding-left: 40px;
+    /* padding-right: 20px; */
+}
+
+.btn{
+    border-radius: 2px;
+    padding: 3px 7px;
+}
+
+#btn1{
+    color:white;
+    background-color: rgba(21, 7, 173, 0.879);
+}
+
+#btn2{
+    color: rgba(21, 7, 173, 0.879);
+}
