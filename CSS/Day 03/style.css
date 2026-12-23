@@ -11,13 +11,24 @@
     /* position: relative; */
     /* padding: 20px; */
    display: flex;
-   
+   flex-wrap: wrapb;
+   /* flex-direction: row-reverse; */
+   flex-direction: row;
+    /* justify-content: flex-start; */
+    /* justify-content: flex-end; */
+    /* justify-content: space-between; */
+    /* justify-content: space-around; */
+    /* justify-content: space-evenly; */
+   /* justify-content: center;
+   align-items: center; */
+   /* align-items: flex-end; */
 }
 
 .box{
-    display: inline;
-    /* height: 20px;
-    width: 20px; */
+    /* display: inline; */
+    height: 200px;
+    width: 200px;
+
     /* display: flex; */
     /* display: inline-block; */
     /* margin: 20px;
