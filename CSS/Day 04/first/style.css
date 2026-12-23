@@ -1,0 +1,55 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    height: 200px;
+    width: 200px;
+    position: relative;
+
+    border: 3px solid burlywood;
+    text-align: center;
+    line-height: 180px;
+    animation-name: xyz;
+    animation-duration: 6s;
+    animation-iteration-count: 2;
+    animation-delay: 0s;
+    animation-direction: alternate;
+    animation-timing-function: ;
+}
+
+@keyframes xyz {
+
+    0%{
+        top: 0px;
+        left: 0px;
+    }
+    25%{
+        top: 500px;
+        left:200px
+    }
+    50%{
+        top:0px;
+        left: 600px;
+    }
+    75%{
+        top: 500px;
+        left: 400px;
+    }
+    100%{
+        top: 400px;
+        left: 800px;
+    }
+
+    /* from {
+        left: 0px;
+        top: 0px;
+    }
+
+    to {
+        left: 400px;
+        top: 400px;
+    } */
+}
