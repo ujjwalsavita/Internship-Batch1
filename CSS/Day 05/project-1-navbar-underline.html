@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar with sliding underline</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      padding: 40px;
+      font-family: Arial, sans-serif;
+      background-color: #eaf0f7;
+    }
+    .nav a {
+      position: relative;
+      display: inline-block;
+      margin: 0 12px;
+      padding: 8px 0;
+      color: #123a6b;
+      text-decoration: none;
+    }
+    .nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 3px;
+      background-color: orangered;
+      transition: width 0.3s;
+    }
+    .nav a:hover::after,
+    .nav a:focus::after {
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="#">Home</a>
+    <a href="#">Courses</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+</body>
+</html>

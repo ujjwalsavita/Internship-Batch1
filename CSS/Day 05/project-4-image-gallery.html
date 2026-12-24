@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image gallery with caption overlay</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      padding: 40px;
+      font-family: Arial, sans-serif;
+      background-color: #eaf0f7;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .photo {
+      position: relative;
+      overflow: hidden;
+      width: 200px;
+      height: 150px;
+      border-radius: 8px;
+    }
+    .photo .img {
+      width: 100%;
+      height: 100%;
+      transition: transform 0.5s;
+    }
+    .photo .caption {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      padding: 12px;
+      color: white;
+      background-color: rgba(0, 0, 0, 0.7);
+      opacity: 0;
+      transform: translateY(100%);
+      transition: transform 0.4s, opacity 0.4s;
+    }
+    .photo:hover .img {
+      transform: scale(1.15);
+    }
+    .photo:hover .caption {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .sea    { background: linear-gradient(skyblue, navy); }
+    .forest { background: linear-gradient(yellowgreen, darkgreen); }
+    .sunset { background: linear-gradient(gold, crimson); }
+  </style>
+</head>
+<body>
+
+  <div class="gallery">
+    <div class="photo"><div class="img sea"></div><div class="caption">Sea</div></div>
+    <div class="photo"><div class="img forest"></div><div class="caption">Forest</div></div>
+    <div class="photo"><div class="img sunset"></div><div class="caption">Sunset</div></div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition with transform</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            padding: 40px;
+            font-family: Arial, sans-serif;
+            background-color: #eaf0f7;
+        }
+
+        .row6 {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .row6 div {
+            width: 90px;
+            height: 90px;
+            line-height: 90px;
+            text-align: center;
+            color: white;
+            background-color: slateblue;
+            transition: transform 0.5s;
+        }
+
+        .row6 .up:hover {
+            transform: translateY(-15px);
+        }
+
+        .row6 .big:hover {
+            transform: scale(1.2);
+        }
+
+        .row6 .turn:hover {
+            transform: rotate(45deg);
+        }
+
+        .row6 .skw:hover {
+            transform: skew(-45deg);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="row6">
+        <div class="up">translate</div>
+        <div class="big">scale</div>
+        <div class="turn">rotate</div>
+        <div class="skw">skew</div>
+    </div>
+
+</body>
+
+</html>

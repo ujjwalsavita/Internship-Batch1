@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timing functions</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      padding: 40px;
+      font-family: Arial, sans-serif;
+      background-color: #eaf0f7;
+    }
+    .race div {
+      width: 110px;
+      padding: 8px;
+      margin-bottom: 8px;
+      color: white;
+      background-color: #123a6b;
+      /* transition-property: width;
+      transition-duration: 2s; */
+
+      transition: width 2s;
+    }
+    .race .t1 { transition-timing-function: linear; }
+    .race .t2 { transition-timing-function: ease; }
+    .race .t3 { transition-timing-function: ease-in; }
+    .race .t4 { transition-timing-function: ease-out; }
+    .race .t5 { transition-timing-function: ease-in-out; }
+    .race:hover div {
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="race">
+    <div class="t1">linear</div>
+    <div class="t2">ease</div>
+    <div class="t3">ease-in</div>
+    <div class="t4">ease-out</div>
+    <div class="t5">ease-in-out</div>
+  </div>
+
+</body>
+</html>
